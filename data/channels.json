@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:58:09Z",
+  "updated_at": "2026-12-04T23:04:24Z",
   "channel_count": 117,
   "stream_count": 419,
   "channels": [
@@ -265,13 +265,13 @@
       "logo": "https://i.imgur.com/gBbLyqh.png",
       "streams": [
         {
-          "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
+          "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
           "quality": "标清",
           "quality_rank": 100,
           "source": "iptv-org",
           "user_agent": null,
           "referer": null,
-          "raw_name": "CCTV-4 America"
+          "raw_name": "CCTV-4 America (576p)"
         }
       ]
     },

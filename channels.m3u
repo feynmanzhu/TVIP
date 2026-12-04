@@ -46,7 +46,7 @@ http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-id="cctv4europe" tvg-name="CCTV-4 欧洲" tvg-logo="https://i.imgur.com/HGLFdfk.png" group-title="央视" zz-definition="标清",CCTV-4 欧洲
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="cctv4america" tvg-name="CCTV-4 美洲" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="央视" zz-definition="标清",CCTV-4 美洲
-https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
+https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV-5" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="央视" zz-definition="自动",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-id="cctv5" tvg-name="CCTV-5" tvg-logo="https://www.xn--rgv465a.top/tvlogo/CCTV-5.png" group-title="央视" zz-definition="自动",CCTV-5
