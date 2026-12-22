@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T22:53:53Z",
+  "updated_at": "2026-12-22T21:19:02Z",
   "stats": {
-    "added": 0,
+    "added": 52,
     "updated": 0,
     "removed": 0,
     "kept": 419
@@ -25,7 +25,7 @@
       "project": "yuechan",
       "feed": "yuechan-gntv",
       "ok": true,
-      "channels": 6,
+      "channels": 58,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "error": null
     }
   ],
-  "channel_count": 117,
-  "stream_count": 419,
-  "commit_message": "chore: 差量更新频道地址 (added 0, updated 0, removed 0)"
+  "channel_count": 121,
+  "stream_count": 471,
+  "commit_message": "chore: 差量更新频道地址 (added 52, updated 0, removed 0)"
 }
