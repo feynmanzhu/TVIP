@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T21:19:02Z",
+  "updated_at": "2026-12-23T21:09:53Z",
   "channel_count": 121,
-  "stream_count": 471,
+  "stream_count": 469,
   "channels": [
     {
       "key": "cctv1",
@@ -291,15 +291,6 @@
           "user_agent": null,
           "referer": null,
           "raw_name": "CCTV-4 Europe"
-        },
-        {
-          "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807419",
-          "quality": "自动",
-          "quality_rank": 80,
-          "source": "yuechan",
-          "user_agent": null,
-          "referer": null,
-          "raw_name": "CCTV-4 欧洲"
         }
       ]
     },
@@ -310,22 +301,13 @@
       "logo": "https://i.imgur.com/gBbLyqh.png",
       "streams": [
         {
-          "url": "https://cdnbarinas.tvzamora.com/cctv/index.m3u8",
+          "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
           "quality": "标清",
           "quality_rank": 100,
           "source": "iptv-org",
           "user_agent": null,
           "referer": null,
-          "raw_name": "CCTV-4 America (576p)"
-        },
-        {
-          "url": "http://43.143.123.112:8168/migu/migu.php?uid=13600944913&ukey=123456&pid=608807416",
-          "quality": "自动",
-          "quality_rank": 80,
-          "source": "yuechan",
-          "user_agent": null,
-          "referer": null,
-          "raw_name": "CCTV-4 美洲"
+          "raw_name": "CCTV-4 America"
         }
       ]
     },
